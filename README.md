@@ -35,6 +35,9 @@ docker run --name chatpad -d -v `pwd`/config.json:/usr/share/nginx/html/config.j
 
 ## One click Deployments
 
+<!-- Hostinger -->
+[![Deploy on Hostinger](https://assets.hostinger.com/vps/deploy.svg)](https://www.hostinger.com/vps/docker-hosting?compose_url=https://github.com/deiucanta/chatpad/)
+
 <!-- Easypanel -->
 [![Deploy on Easypanel](https://easypanel.io/img/deploy-on-easypanel-40.svg)](https://easypanel.io/docs/templates/chatpad)
 
