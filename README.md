@@ -49,6 +49,9 @@ docker run --name chatpad -d -v `pwd`/config.json:/usr/share/nginx/html/config.j
 
 [![Deploy to DO](https://www.deploytodo.com/do-btn-blue.svg)](https://cloud.digitalocean.com/apps/new?repo=https://github.com/deiucanta/chatpad/tree/main)
 
+<!-- ZopDay -->
+[![Deploy to ZopDay](https://zop.dev/deploytozopday-inkhard.svg)](https://zop.dev/zopday/app/deploy?image=ghcr.io/deiucanta/chatpad:latest&port=80&name=chatpad&utm_source=github&utm_medium=one_click&utm_content=chatpad)
+
 
 ## Give Feedback
 
